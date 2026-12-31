@@ -10,6 +10,20 @@ Paste a client's request and BriefReady extracts requirements, identifies missin
 
 Every confirmed requirement is backed by the client's exact words. No assumptions. No invented requirements.
 
+## Screenshots
+
+<img width="1920" height="860" alt="Screenshot (218)" src="https://github.com/user-attachments/assets/cfa102dd-a628-4b81-9411-538bce453357" />
+
+<img width="1911" height="861" alt="Screenshot (219)" src="https://github.com/user-attachments/assets/87399247-8eb7-4570-b7a9-dcdc5e4a9ce2" />
+
+<img width="1897" height="875" alt="Screenshot (220)" src="https://github.com/user-attachments/assets/226f25de-d641-4809-87a8-8a1c7daa9c0a" />
+
+<img width="1897" height="875" alt="Screenshot (221)" src="https://github.com/user-attachments/assets/b38209e1-e287-4849-8a82-6d693d788b6d" />
+
+
+
+
+
 ---
 
 ## ✨ Key Features
